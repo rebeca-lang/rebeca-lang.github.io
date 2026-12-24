@@ -13,7 +13,7 @@ redirect_from: "/wiki/pmwiki.php/Rebeca/Publications"
 
 - Marjan Sirjani, Edward A. Lee, Zahra Moezkarimi, Bahman Pourvatan, Bjarne Johansson, Stefan Marksteiner, Alessandro V. Papadopoulos: Actors for Timing Analysis of Distributed Redundant Controllers. Concurrent Programming, Open Systems and Formal Methods 2026: 189-214
 \\
-<a class="link link_pdf" href="/assets/papers/2026/SirjaniEtal-ActorsForTimingAnalysisl.pdf">PDF</a>
+<a class="link link_pdf" href="/assets/papers/2026/SirjaniEtal-ActorsForTimingAnalysis.pdf">PDF</a>
 
 
 #### 2025
